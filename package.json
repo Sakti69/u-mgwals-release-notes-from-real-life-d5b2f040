@@ -1,0 +1,1 @@
+{"description":"Release Notes From Real Life — one brutally honest changelog line for an everyday habit.","engines":{"node":">=22"},"license":"MIT","name":"u-mgwals-release-notes-from-real-life-d5b2f040","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"0.0.2"}
